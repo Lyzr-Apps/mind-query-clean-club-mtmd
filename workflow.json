@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Question",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "knowledge_agent",
+      "type": "Agent",
+      "label": "Internal Knowledge Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Agent Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "knowledge_agent"
+    },
+    {
+      "source": "knowledge_agent",
+      "target": "output_node"
+    }
+  ]
+}

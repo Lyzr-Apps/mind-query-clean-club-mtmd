@@ -1,0 +1,28 @@
+{
+  "agent_name": "Internal Knowledge Agent",
+  "agent_id": "69a543d7d59147c2c2e3d173",
+  "description": "Searches company documentation via RAG, synthesizes conversational answers that cite specific source documents, and supports multi-turn follow-up questions for deeper exploration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sources": [
+      {
+        "document_name": "string",
+        "excerpt": "string"
+      }
+    ],
+    "confidence": "string"
+  },
+  "example_response": {
+    "answer": "The synthesized conversational answer with inline source citations",
+    "sources": [
+      {
+        "document_name": "Name of the source document",
+        "excerpt": "Relevant excerpt from the document"
+      }
+    ],
+    "confidence": "Confidence level based on how well the knowledge base covered the question"
+  }
+}

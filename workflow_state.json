@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "name": "Internal Knowledge Agent",
+      "agent_id": "69a543d7d59147c2c2e3d173",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "69a543c600c2d274880f8d1d",
+      "rag_name": "companydocskbv7qq",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3
+    }
+  ]
+}
